@@ -1,0 +1,14 @@
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\bin\Debug\net9.0\BIBLIOTECA.exe
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\bin\Debug\net9.0\BIBLIOTECA.deps.json
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\bin\Debug\net9.0\BIBLIOTECA.runtimeconfig.json
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\bin\Debug\net9.0\BIBLIOTECA.dll
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\bin\Debug\net9.0\BIBLIOTECA.pdb
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.AssemblyInfoInputs.cache
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.AssemblyInfo.cs
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.csproj.CoreCompileInputs.cache
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.dll
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\obj\Debug\net9.0\refint\BIBLIOTECA.dll
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.pdb
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.genruntimeconfig.cache
+C:\Users\Misae\OneDrive\Escritorio\Nueva carpeta\BIBLIOTECA\obj\Debug\net9.0\ref\BIBLIOTECA.dll
